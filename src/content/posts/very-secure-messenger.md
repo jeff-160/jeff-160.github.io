@@ -1,6 +1,6 @@
 ---
 title: "Very Secure Messenger"
-date: 2026-01-12
+date: 2026-12-01
 summary: "dreamhack platinum 4 web chall"
 tags: ["dreamhack", "ctf", "web", "command injection", "rce"]
 ---
