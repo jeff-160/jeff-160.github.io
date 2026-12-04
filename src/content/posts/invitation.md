@@ -5,9 +5,9 @@ summary: "dreamhack platinum 4 web chall"
 tags: ["dreamhack", "ctf", "web", "json injection", "ognl injection", "rce"]
 ---
 
-This challenge involves a Spring Boot web application.  
-
 <img src="/blog/invitation/images/chall.png" width=600>
+
+This challenge involves a Spring Boot web application.  
 
 The free chall hint gives us a big clue about the intended solve path.  
 
