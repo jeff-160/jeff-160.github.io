@@ -1,6 +1,6 @@
 ---
 title: "Autumn Leaves"
-date: 2026-12-11
+date: 2026-12-06
 summary: "dreamhack platinum 3 web chall"
 tags: ["dreamhack", "ctf", "web", "ssti"]
 ---
