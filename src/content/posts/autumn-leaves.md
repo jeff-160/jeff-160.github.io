@@ -108,7 +108,7 @@ Instead, we can leverage the webapp's own error handling to give ourselves an or
 Using the payload below, if the condition is truthy, the Thymeleaf pre-processor will correctly resolve `id` to the pre-defined `guest` template, otherwise, a non-existent template will be accessed and redirected to the error page.  
 
 ```
-__${ <cond> ? 'guest' : 'nonexistent' }__::.x
+__${ <condition> ? 'guest' : 'nonexistent' }__::.x
 ```
 
 With this oracle, we can then leak the contents of `/flag.c`.  
