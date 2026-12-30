@@ -1,6 +1,6 @@
 ---
 title: "My Proto Folio"
-date: 2026-12-30
+date: 2026-12-29
 summary: "dreamhack platinum 2 web chall"
 tags: ["dreamhack", "ctf", "web", "prototype pollution", "ssrf", "race condition", "dns rebinding", "rce"]
 ---
