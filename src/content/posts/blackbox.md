@@ -1,5 +1,5 @@
 ---
-title: "Blackbox"
+title: "BlackBox"
 date: 2026-12-30
 summary: "dreamhack platinum 4 web chall"
 tags: ["dreamhack", "ctf", "web", "prototype pollution", "rce"]
